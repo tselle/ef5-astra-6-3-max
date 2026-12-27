@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Emberfall · Viewport checks</title>
+<style>
+*{box-sizing:border-box}
+body{display:flex;flex-wrap:wrap;gap:18px;background:#252937;color:#e9dec8;font:15px/1.5 system-ui;margin:20px}
+iframe{border:0;display:block;outline:1px solid #94835f;margin-top:7px}
+nav{width:100%;display:flex;gap:15px;flex-wrap:wrap}a{color:#f6ca7b}section{display:flex;gap:18px;flex-direction:column}
+</style>
+<nav aria-label="Test scene"></nav>
+<section>390 × 844<iframe width="390" height="844" title="Portrait"></iframe></section>
+<section>568 × 320<iframe width="568" height="320" title="Short landscape"></iframe>
+<div>900 × 560<iframe width="900" height="560" title="Tablet"></iframe></div></section>
+<section>1280 × 577<iframe width="1280" height="577" title="Wide"></iframe></section>
+<script>
+const scenes={town:'Thornwick',cards:'Chooser',road:'Road',cellar:'Rats',lock:'Key',boss:'Skarrik',board:'Battle',high:'Level 17',grull:'Grull',save:'Continue'};
+for(const [id,title] of Object.entries(scenes)){
+ const link=document.createElement('a');
+ link.textContent=title;link.href='#'+id;document.querySelector('nav').append(link)
+}
+function loadScene(){
+ const id=location.hash.slice(1);
+ const scene=Object.hasOwn(scenes,id)?id:'town';
+ for(const frame of document.querySelectorAll('iframe')){
+  const fresh=frame.cloneNode(false);fresh.src='preview.html#'+scene;frame.replaceWith(fresh)
+ }
+}
+window.addEventListener('hashchange',loadScene);
+loadScene();
+</script>
+</html>

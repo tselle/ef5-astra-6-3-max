@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Emberfall · Test scene</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0e13">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="../css/style.css">
+</head><body>
+<canvas id="scape" aria-hidden="true"></canvas><div id="veil"></div>
+<main id="app">
+<section id="title">
+<div class="brand">
+<svg viewBox="0 0 300 100" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+<defs><linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fff5bf"/><stop offset=".45" stop-color="#ffba3c"/><stop offset="1" stop-color="#ea4a19"/></linearGradient>
+<g id="wing"><path d="M135 75 Q126 49 100 45 L36 41 L77 52 Q107 54 135 75 M122 71 Q103 56 62 54 L83 62 L103 64 Z M119 75 L82 66 L97 75 L108 74 Z M86 42 L98 35 L129 52 M54 49 L17 45 M115 81 L129 81 L148 96" fill="#e8b052" fill-opacity=".19"/><path d="M78 46 L101 48 L116 55 M93 58 L105 60 M36 39 L31 41 L36 43Z"/></g></defs>
+<use href="#wing"/><use href="#wing" transform="translate(300) scale(-1 1)"/>
+<path fill="url(#fire)" stroke="none" d="M149 81 C116 70 135 45 144 35 Q150 24 146 5 Q167 24 155 48 Q165 45 165 31 Q190 64 154 81 Q164 60 150 49 Q141 64 149 81Z"/><path d="M150 85 L146 78 L150 62 L154 78Z M127 53 Q120 71 150 89 Q180 71 173 53" fill="#ffe897"/>
+</svg>
+<h1>Emberfall</h1><div class="subtitle">The Emberwild Saga</div></div>
+<nav id="mainmenu" aria-label="Main menu"></nav>
+<div class="sparks" aria-hidden="true"></div>
+</section>
+<section hidden class="page" id="campaign"></section><section hidden class="page" id="assembly"></section>
+<section hidden id="game" tabindex="-1">
+<header id="hud"><button id="partybtn"></button><div id="loc"></div><div id="bearing"></div><div id="money"></div><button id="padbtn" aria-label="Touch controls"></button></header>
+<div id="viewport"><div id="stage"><canvas id="view3d"></canvas><canvas hidden id="overCanvas"></canvas><canvas hidden id="combatCanvas"></canvas><div id="pads"></div><div id="battlehud" hidden></div></div></div>
+<div id="below"><div id="cmdbar"></div><div id="cmdhint"></div><div id="log" role="log"></div></div>
+<button id="mapbtn" aria-label="Open map"><canvas width="500" height="420" id="minimap"></canvas></button>
+<aside id="party" hidden></aside></section>
+</main><div id="dialogs"></div>
+<script src="fixture.js"></script>
+<script src="../js/rules.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/modules.js"></script>
+<script src="../js/monsters.js"></script>
+<script src="../js/wilds.js"></script>
+<script src="../js/treasure.js"></script>
+<script src="../js/adventures.js"></script>
+<script src="../js/exchange.js"></script>
+<script src="../js/figures.js"></script>
+<script src="../js/view3d.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/combat.js"></script>
+<script src="../js/overland.js"></script>
+<script src="../js/campaign.js"></script>
+<script src="../js/journal.js"></script>
+<script src="../js/map.js"></script>
+<script src="../js/bestiary.js"></script>
+<script src="../js/navpad.js"></script>
+<script src="../js/watch.js"></script>
+<script src="../js/library.js"></script>
+<script src="../js/game.js"></script>
+</body></html>
